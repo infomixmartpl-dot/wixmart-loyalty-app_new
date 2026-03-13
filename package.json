@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@shopify/storefront-api-client": "^1.0.10",
+    "expo-image": "^55.0.6"
+  }
+}
